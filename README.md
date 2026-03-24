@@ -1,4 +1,4 @@
-# Road Safety Alert System
+# <center>anzen 安全</center>
 
 A computer vision project that detects vehicles, pedestrians, and road hazards in images using YOLOv8 and fires alerts based on configurable rules.
 
